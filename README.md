@@ -91,12 +91,12 @@ Amphenol LTW **UC-00PMFY-SC7001** (circular, 13/16"-28 UNS, IP67, 3 A): listed i
 * Cinch/Stewart IP-rated USB-C product sheet (Farnell copy): https://www.farnell.com/datasheets/4772634.pdf
 * Amphenol LTW USB Type-C waterproof catalog (Digi-Key copy): https://media.digikey.com/Resources/Amphenol-LTW/amphenol-ltw-usb-type-c-waterproof-connectors.pdf
 * Seen only in search-result excerpts, **not opened**: amphenolltw.com/product-info/USB/USB-Receptacle/UC-00PMFY-SC7001.html and the Digi-Key/Mouser listings. The Mouser "AmphenolLTW_USBConnector.pdf" link returned an HTML page, not a PDF.
-* Copies are in \`ref/ds/\`. **No prices were verified, so none are listed.**
+* **No prices were verified, so none are listed.**
 
 ## O-ring / gland maths (Parker)
 
 Source: Parker O-Ring Handbook **ORD 5700** (2018 edition), Section 4, **Design Chart 4-3 "O-Ring Face Seal Glands"** and Section 3.6 "Squeeze". Parker's own PDF URL gave a 403, so I read a third-party copy at
-https://static1.squarespace.com/static/5e25fda66b02aa4a67e0e89b/t/5e307134d4520c015cc544c8/1580233039488/PARKER+O-RING+HANDBOOK.pdf (excerpts in \`ref/\`).
+https://static1.squarespace.com/static/5e25fda66b02aa4a67e0e89b/t/5e307134d4520c015cc544c8/1580233039488/PARKER+O-RING+HANDBOOK.pdf.
 
 * 1.78 mm (.070 in) section: gland depth 1.27-1.37 mm (.050-.054 in), squeeze 19-32 %, groove width for liquids 2.57-2.72 mm.
 * 2.62 mm (.103 in) section: depth 1.88-2.03 mm, width for liquids 3.45-3.61 mm.
